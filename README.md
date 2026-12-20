@@ -164,9 +164,9 @@ Copilot raised 17 possible problems. I checked each one against the code: 3 were
 | `ML_IDS_Project.ipynb` | The Colab notebook: setup, self-test, training and results |
 | `charts/` | The charts in this README, from the official 1.4.0 run |
 
-## Author
+## Credits
 
-Aubrey Freiburger, CSIT 2033 Programming for Cybersecurity, Trine University, fall 2026.
+Built as a two-person group project for CSIT 2033 Programming for Cybersecurity, Trine University, fall 2026. This repository is maintained by Aubrey Freiburger.
 
 ## License
 
