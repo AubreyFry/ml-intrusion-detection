@@ -167,3 +167,9 @@ Copilot raised 17 possible problems. I checked each one against the code: 3 were
 ## Author
 
 Aubrey Freiburger, CSIT 2033 Programming for Cybersecurity, Trine University, fall 2026.
+
+## License
+
+Apache License 2.0. See LICENSE.
+
+The licence covers the code in this repository. Datasets and other third-party material keep their own terms.
